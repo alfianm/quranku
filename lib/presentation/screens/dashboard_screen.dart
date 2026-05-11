@@ -13,6 +13,7 @@ import 'khatam_screen.dart';
 import 'calendar_screen.dart';
 import 'hadith_arbain_screen.dart';
 import 'bookmark_screen.dart';
+import 'tuntunan_sholat_screen.dart';
 import 'profile_screen.dart';
 import 'dart:async';
 import 'dart:math';
@@ -301,7 +302,9 @@ class _DashboardScreenState extends ConsumerState<DashboardScreen> {
                   Navigator.push(context, MaterialPageRoute(builder: (_) => const HadithArbainScreen()));
                 }),
                 const SizedBox(width: 12),
-                Expanded(child: const SizedBox()),
+                _featureBtn(Icons.accessibility_new_rounded, 'Sholat', () {
+                  Navigator.push(context, MaterialPageRoute(builder: (_) => const TuntunanSholatScreen()));
+                }),
               ]),
             ]),
             const SizedBox(height: 20),
